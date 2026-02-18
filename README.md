@@ -4,6 +4,8 @@ A React Native utility that helps detect whether your app is running
 under Android battery optimization (Doze / App Standby) and provides an
 easy way to guide users to disable it.
 
+[A Complete Guide to Build a Battery Consumption Analyzer in React Native.](https://www.sevensquaretech.com/build-react-native-battery-consumption-analyzer-github-code/)
+
 ✨ Features
 
 - 🔋 Detect if battery optimization is enabled
